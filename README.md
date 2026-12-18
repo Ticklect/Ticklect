@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-dark.svg" alt="Ticklect banner" width="100%">
-</picture>
+<img src="./assets/banner-hand-cut.webp" alt="Ticklect banner in forest green with cream paper contours" width="100%">
 
 I like making things easier. Most of my projects start because something takes too long, has too many steps, or just gets on my nerves.
 
