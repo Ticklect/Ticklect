@@ -10,6 +10,6 @@ I like making things easier. Most of my projects start because something takes t
 
 **[Easy Social MCPs](https://github.com/Ticklect/Easy-Social-MCPs)** — Use Reddit, X, TikTok and YouTube from an MCP client without setting up developer API keys.
 
-**[TVDoctor](https://github.com/Ticklect/tvdoctor)** — Tests TV apps using D-pad controls and finds places where the navigation gets stuck.
+**[UIProof](https://github.com/Ticklect/UIProof)** — Helps coding agents find keyboard and TV remote navigation bugs and verify supported fixes. I’m working on faster scans, easier setup, and support for more apps and devices.
 
 **[YouTube Downloader](https://github.com/Ticklect/youtube-downloader)** — Pick videos from a channel and save the video, audio or captions to your PC.
