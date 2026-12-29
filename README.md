@@ -4,11 +4,13 @@ I like making things easier. Most of my projects start because something takes t
 
 ### stuff i've made
 
-**[Easy Social MCPs](https://github.com/Ticklect/Easy-Social-MCPs)** — Use Reddit, X, TikTok and YouTube from an MCP client without setting up developer API keys.
-
-**[UIProof](https://github.com/Ticklect/UIProof)** — Helps coding agents find keyboard and TV remote navigation bugs and verify supported fixes. I’m working on faster scans, easier setup, and support for more apps and devices.
+**[Smart Autocorrect](https://github.com/Ticklect/smart-autocorrect)** — Fixes your typos as you type, all over Windows. Offline, private, and easy to make your own.
 
 **[YouTube Downloader](https://github.com/Ticklect/youtube-downloader)** — Pick videos from a channel and save the video, audio or captions to your PC.
+
+### stuff i contribute to
+
+**[LumeGX](https://github.com/gabztoo/LumeGX-RDNA1)** — I mostly work on the frame generation and the F10 settings menu. The frame generation also has its own repo: [MVFG](https://github.com/Ticklect/MVFG).
 
 ### support me
 
