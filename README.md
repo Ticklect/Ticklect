@@ -10,7 +10,7 @@ I like making things easier. Most of my projects start because something takes t
 
 ### stuff i contribute to
 
-**[LumeGX](https://github.com/gabztoo/LumeGX-RDNA1)** — I mostly work on the frame generation and the F10 settings menu. The frame generation also has its own repo: [MVFG](https://github.com/Ticklect/MVFG).
+**[LumeGX](https://github.com/gabztoo/LumeGX-RDNA1)** — I work on improving the overall experience. The frame generation also has its own repo: [MVFG](https://github.com/Ticklect/MVFG).
 
 ### support me
 
